@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prêmio Esporte Ceará · Telão</title>
 <style>
-:root{color-scheme:dark;--black:#000;--white:#fff;--gold:#d9bc7a}
-*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--black);color:var(--white);font-family:"Segoe UI",Arial,sans-serif}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
-.screen-wrap{max-width:1600px;margin:auto}.screen{container-type:inline-size;position:relative;aspect-ratio:16/9;width:100%;background:var(--black);color:var(--white);overflow:hidden;text-align:center;display:flex;align-items:center;justify-content:center;padding:4.5%}
-.screen-header{position:absolute;top:6%;left:4.5%;right:4.5%;text-align:center}.event-name{font-family:Georgia,"Times New Roman",serif;font-size:3.4cqw;letter-spacing:-.025em;line-height:1.2;color:var(--gold)}
-.announcement{width:100%;margin-top:5cqw}.status{display:inline-block;border:1px solid var(--gold);padding:.75cqw 2.2cqw;font-size:2.35cqw;line-height:1.3;letter-spacing:.065em;color:var(--gold);font-weight:600;text-transform:uppercase}.screen.call .status{background:var(--gold);color:var(--black)}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:8.5cqw;line-height:1.1;font-weight:400;letter-spacing:-.035em;margin:2.7cqw 0 0;color:var(--white)}h1 span{display:block}h1 .qualifier{font-size:.81em;letter-spacing:-.025em;margin-top:.5cqw}
-.instruction{font-size:2.1cqw;line-height:1.4;color:var(--white);margin:3.2cqw 0 0}
-.operator{max-width:1000px;margin:32px auto 50px;padding:24px;border-top:1px solid #d9bc7a66}.operator-top{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}h2{font-size:22px;margin:0 0 6px;font-weight:600}.operator p{font-size:15px;color:var(--white);line-height:1.6;margin:8px 0}
-button{background:var(--black);border:1px solid var(--gold);border-radius:5px;padding:12px 20px;color:var(--white);font-weight:600}button:hover{border-color:var(--white)}.primary{background:var(--gold);border-color:var(--gold);color:var(--black)}.primary:hover{background:var(--white)}
-form{margin-top:26px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) auto;gap:18px;align-items:end}label{display:block;font-size:14px;font-weight:600}select{display:block;width:100%;background:var(--black);border:1px solid var(--gold);border-radius:5px;padding:12px 10px;margin-top:8px;color:var(--white)}
-#feedback{min-height:25px;margin-top:18px;color:var(--gold)}.help{margin-top:22px!important;padding-top:20px;border-top:1px solid #d9bc7a66}.screen-hint{display:none}
-body.tv{background:var(--black);height:100vh;display:grid;place-items:center;overflow:hidden}.tv .operator{display:none}.tv .screen-wrap{width:min(100vw,177.7778vh);max-width:none}.tv .screen-hint{display:block;position:fixed;bottom:8px;left:50%;transform:translateX(-50%);font-size:12px;padding:8px 14px;background:var(--black);opacity:0;pointer-events:none}.tv.show-hint .screen-hint{opacity:1;pointer-events:auto}.tv:fullscreen .screen-hint{display:none}
+:root{color-scheme:light;--black:#151515;--white:#fff;--gold:#d9bc7a;--screen-bg:#fff;--screen-ink:#151515}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f5f5f5;color:var(--black);font-family:"Segoe UI",Arial,sans-serif}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.screen-wrap{max-width:1600px;margin:auto}.screen{container-type:inline-size;position:relative;aspect-ratio:16/9;width:100%;background:var(--screen-bg);color:var(--screen-ink);overflow:hidden;text-align:center;display:flex;align-items:center;justify-content:center;padding:4.5%}
+.screen-header{position:absolute;top:6%;left:4.5%;right:4.5%;text-align:center}.event-name{font-family:Georgia,"Times New Roman",serif;font-size:3.4cqw;letter-spacing:-.025em;line-height:1.2;color:var(--screen-ink)}
+.announcement{width:100%;margin-top:5cqw}.status{display:inline-block;border:1px solid var(--screen-ink);padding:.75cqw 2.2cqw;font-size:2.35cqw;line-height:1.3;letter-spacing:.065em;color:var(--screen-ink);font-weight:600;text-transform:uppercase}.screen.call .status{background:var(--screen-ink);color:var(--screen-bg)}
+.nominees{font-size:2.1cqw;font-weight:500;line-height:1.3;margin:2cqw 0 .4cqw}.screen.vip h1{margin-top:2.7cqw}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:6.8cqw;line-height:1.12;font-weight:400;letter-spacing:-.035em;margin:0;color:var(--screen-ink)}h1 span{display:block}h1 .qualifier{font-size:.81em;letter-spacing:-.025em;margin-top:.5cqw}
+.instruction{font-size:2.1cqw;line-height:1.4;color:var(--screen-ink);margin:2.8cqw 0 0}
+.operator{max-width:1000px;margin:32px auto 50px;padding:24px;border-top:1px solid #d9bc7a66}.operator-top{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}h2{font-size:22px;margin:0 0 6px;font-weight:600}.operator p{font-size:15px;color:var(--black);line-height:1.6;margin:8px 0}
+button{background:var(--white);border:1px solid var(--black);border-radius:5px;padding:12px 20px;color:var(--black);font-weight:600}button:hover{border-color:#79613e}.primary{background:var(--gold);border-color:var(--gold);color:var(--black)}.primary:hover{background:var(--white)}
+form{margin-top:26px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) auto;gap:18px;align-items:end}label{display:block;font-size:14px;font-weight:600}select{display:block;width:100%;background:var(--white);border:1px solid #777;border-radius:5px;padding:12px 10px;margin-top:8px;color:var(--black)}
+#feedback{min-height:25px;margin-top:18px;color:#62502c}.help{margin-top:22px!important;padding-top:20px;border-top:1px solid #d9bc7a66}.screen-hint{display:none}
+body.tv{background:var(--screen-bg);height:100vh;display:grid;place-items:center;overflow:hidden}.tv .operator{display:none}.tv .screen-wrap{width:min(100vw,177.7778vh);max-width:none}.tv .screen-hint{display:block;position:fixed;bottom:8px;left:50%;transform:translateX(-50%);font-size:12px;padding:8px 14px;background:var(--white);opacity:0;pointer-events:none}.tv.show-hint .screen-hint{opacity:1;pointer-events:auto}.tv:fullscreen .screen-hint{display:none}
 @media(max-width:760px){form{grid-template-columns:1fr}.operator{padding:24px 18px}.operator-top{gap:12px}}
 </style>
 </head>
@@ -26,7 +27,8 @@ body.tv{background:var(--black);height:100vh;display:grid;place-items:center;ove
  <header class="screen-header"><div class="event-name">Prêmio Esporte Ceará</div></header>
  <section class="announcement" aria-live="polite" aria-atomic="true">
   <div class="status" id="status">Em preparação</div>
-  <h1 id="category"><span id="category-title">Atleta masculino</span><span id="qualifier" class="qualifier" hidden></span></h1>
+  <div class="nominees" id="nominees" hidden></div>
+  <h1 id="category"><span id="category-title">Presidentes,</span><span id="qualifier" class="qualifier">Autoridades e Vips</span></h1>
   <p class="instruction" id="instruction">Aguardem a chamada para se dirigir ao palco.</p>
  </section>
 </main>
@@ -36,16 +38,17 @@ body.tv{background:var(--black);height:100vh;display:grid;place-items:center;ove
  <div class="operator-top"><div><h2>Painel da organização</h2><p>Selecione a categoria e o momento da premiação.</p></div><button type="button" id="open-screen">Abrir telão</button></div>
  <form id="controls">
   <label>Categoria<select name="category">
-   <option value="0">Atleta masculino</option>
-   <option value="1">Atleta feminino</option>
-   <option value="2">Atleta masculino com deficiência</option>
-   <option value="3">Atleta feminino com deficiência</option>
-   <option value="4">Técnico</option>
+   <option value="5">Presidentes, Autoridades e Vips — Branco</option>
+   <option value="0">Indicados Melhor Atleta Masculino — Dourada</option>
+   <option value="1">Indicadas Melhor Atleta Feminino — Prata</option>
+   <option value="2">Indicados Melhor Atleta Masc. com Deficiência — Verde</option>
+   <option value="3">Indicadas Melhor Atleta Fem. com Deficiência — Rosa</option>
+   <option value="4">Indicados Melhor Técnico(a) — Azul</option>
   </select></label>
   <label>Exibir como<select name="mode"><option value="prepare">Em preparação</option><option value="call">Chamada ao palco</option></select></label>
   <button type="submit" class="primary">Publicar no telão</button>
  </form>
- <p id="feedback" role="status">No telão: Atleta masculino — Em preparação.</p>
+ <p id="feedback" role="status">No telão: Presidentes, Autoridades e Vips — Em preparação.</p>
  <p class="help">Clique em <strong>Abrir telão</strong>, mova a janela para a TV e pressione <strong>F</strong> para tela cheia. Use a TV como tela estendida e deixe o painel no computador. As duas janelas devem permanecer abertas no mesmo navegador. Funciona sem internet.</p>
 </section>
 <script>
@@ -55,13 +58,62 @@ const tv=new URLSearchParams(location.search).has('tela');
 document.body.classList.toggle('tv',tv);
 const key='premio-esporte-ceara-v3';
 const categories=[
- {title:'Atleta masculino',qualifier:''},
- {title:'Atleta feminino',qualifier:''},
- {title:'Atleta masculino',qualifier:'com deficiência'},
- {title:'Atleta feminino',qualifier:'com deficiência'},
- {title:'Técnico',qualifier:''}
+ {
+  "title": "Melhor Atleta Masculino",
+  "qualifier": "",
+  "nominees": "Indicados",
+  "label": "Indicados Melhor Atleta Masculino",
+  "color": "Dourada",
+  "bg": "#D9B65C",
+  "ink": "#151515"
+ },
+ {
+  "title": "Melhor Atleta Feminino",
+  "qualifier": "",
+  "nominees": "Indicadas",
+  "label": "Indicadas Melhor Atleta Feminino",
+  "color": "Prata",
+  "bg": "#D6D9DE",
+  "ink": "#151515"
+ },
+ {
+  "title": "Melhor Atleta Masculino",
+  "qualifier": "com deficiência",
+  "nominees": "Indicados",
+  "label": "Indicados Melhor Atleta Masc. com Deficiência",
+  "color": "Verde",
+  "bg": "#176B43",
+  "ink": "#FFFFFF"
+ },
+ {
+  "title": "Melhor Atleta Feminino",
+  "qualifier": "com deficiência",
+  "nominees": "Indicadas",
+  "label": "Indicadas Melhor Atleta Fem. com Deficiência",
+  "color": "Rosa",
+  "bg": "#F1ADC8",
+  "ink": "#151515"
+ },
+ {
+  "title": "Melhor Técnico(a)",
+  "qualifier": "",
+  "nominees": "Indicados",
+  "label": "Indicados Melhor Técnico(a)",
+  "color": "Azul",
+  "bg": "#1D4FA0",
+  "ink": "#FFFFFF"
+ },
+ {
+  "title": "Presidentes,",
+  "qualifier": "Autoridades e Vips",
+  "nominees": "",
+  "label": "Presidentes, Autoridades e Vips",
+  "color": "Branco",
+  "bg": "#FFFFFF",
+  "ink": "#151515"
+ }
 ];
-let state={category:0,mode:'prepare'},screenWindow=null,channel=null;
+let state={category:5,mode:'prepare'},screenWindow=null,channel=null;
 const form=document.getElementById('controls');
 function valid(value){return value&&Number.isInteger(value.category)&&value.category>=0&&value.category<categories.length&&['prepare','call'].includes(value.mode)}
 try{const saved=JSON.parse(localStorage.getItem(key));if(valid(saved))state=saved}catch{}
@@ -69,12 +121,16 @@ function statusText(){return state.mode==='prepare'?'Em preparação':'Chamada a
 function feedback(message){document.getElementById('feedback').textContent=message}
 function render(){
  const item=categories[state.category];
+ document.documentElement.style.setProperty('--screen-bg',item.bg);
+ document.documentElement.style.setProperty('--screen-ink',item.ink);
+ document.querySelector('.screen').classList.toggle('vip',state.category===5);
+ const nominees=document.getElementById('nominees');nominees.textContent=item.nominees;nominees.hidden=!item.nominees;
  document.getElementById('status').textContent=statusText();
  document.querySelector('.screen').classList.toggle('call',state.mode==='call');
- document.getElementById('instruction').textContent=state.mode==='prepare'?'Aguardem a chamada para se dirigir ao palco.':'Convidamos os homenageados desta categoria ao palco.';
+ document.getElementById('instruction').textContent=state.mode==='prepare'?'Aguardem a chamada para se dirigir ao palco.':(state.category===5?'Convidamos presidentes, autoridades e vips ao palco.':item.nominees==='Indicadas'?'Convidamos as indicadas desta categoria ao palco.':'Convidamos os indicados desta categoria ao palco.');
  document.getElementById('category-title').textContent=item.title;
  const qualifier=document.getElementById('qualifier');qualifier.textContent=item.qualifier;qualifier.hidden=!item.qualifier;
- feedback('No telão: '+item.title+(item.qualifier?' '+item.qualifier:'')+' — '+statusText()+'.');
+ feedback('No telão: '+item.label+' — '+statusText()+' • Fundo '+item.color.toLowerCase()+'.');
 }
 function fillForm(){form.elements.category.value=String(state.category);form.elements.mode.value=state.mode}
 function receive(value){if(valid(value)){state={category:value.category,mode:value.mode};render();if(!tv)fillForm()}}
