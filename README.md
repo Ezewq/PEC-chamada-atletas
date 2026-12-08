@@ -1,6 +1,6 @@
 # Prêmio Esporte Ceará
 
-Demonstração de telão para a cerimônia de premiação, com identidade em azul profundo e dourado.
+Demonstração de telão para a cerimônia de premiação, com fundo preto liso, texto branco e destaques dourados. A composição prioriza categoria e chamada em letras grandes, sem ornamentos ou textos laterais.
 
 [Abrir demonstração e painel](https://ezewq.github.io/PEC-chamada-atletas/)
 
