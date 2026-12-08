@@ -1,6 +1,6 @@
 # Prêmio Esporte Ceará
 
-Demonstração de telão para a cerimônia de premiação, com fundo preto liso, texto branco e destaques dourados. A composição prioriza categoria e chamada em letras grandes, sem ornamentos ou textos laterais.
+Demonstração de telão para a cerimônia de premiação. O fundo muda automaticamente conforme o grupo selecionado, tanto em preparação quanto em chamada. O visual mantém fundo liso e letras grandes, sem ornamentos ou textos laterais.
 
 [Abrir demonstração e painel](https://ezewq.github.io/PEC-chamada-atletas/)
 
@@ -15,13 +15,18 @@ Demonstração de telão para a cerimônia de premiação, com fundo preto liso,
 
 As janelas do painel e do telão precisam estar abertas no mesmo navegador e computador. O painel não aparece na janela do telão. Alterações são locais ao navegador: uma pessoa que abre o link em outro computador vê sua própria demonstração, sem alterar o telão da organização.
 
-## Categorias
+## Grupos e cores
 
-- Atleta masculino
-- Atleta feminino
-- Atleta masculino com deficiência
-- Atleta feminino com deficiência
-- Técnico
+| Grupo | Fundo |
+| --- | --- |
+| Presidentes, Autoridades e Vips | Branco |
+| Indicados Melhor Atleta Masculino | Dourada |
+| Indicadas Melhor Atleta Feminino | Prata |
+| Indicados Melhor Atleta Masc. com Deficiência | Verde |
+| Indicadas Melhor Atleta Fem. com Deficiência | Rosa |
+| Indicados Melhor Técnico(a) | Azul |
+
+As cores são sólidas. Os fundos claros usam texto escuro; verde e azul usam texto branco. A cor acompanha o grupo e permanece igual na preparação e na chamada. A publicação atualiza o fundo e os textos nas duas janelas.
 
 ## Arquivo independente
 
